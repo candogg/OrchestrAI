@@ -65,6 +65,7 @@ Exe imzalı değildir; Windows ilk açılışta uyarı gösterebilir. Dosyayı s
 - Logolu açılış ekranı
 - Tray'de arka planda çalışma
 - Windows ve tarayıcı bildirimleri
+- Tarayıcı küçültülünce görev özetini gösteren mini pencere
 - Renk temaları ve kapatılabilir animasyonlar
 - İlk açılışta mevcut Claude ayarlarından kurulum önerisi
 - Verileri bilgisayarda saklama, arayüze yalnızca bu bilgisayardan erişim
